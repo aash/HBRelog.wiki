@@ -1,3 +1,5 @@
+* **per profile HBR log viewer**  
+It is difficult to filter out profile specific messages, so per profile log viewer would be handy.
 * **HB key pool**  
 Now HB keys is hard linked to HBR(elog) profiles, so you should assign keys by hand. Suppose you have two HBR profiles (X and Y) which bound to the same HB key (Z); and also you have a bunch of free HB keys. You can not run them without assigning free HB key by hand to either X or Y. So lets introduce new global option to specify all HB key you have. And it will be HBRelog's job to assign free keys.
 * **proceed to the next task if HB profile finished**  
@@ -8,7 +10,7 @@ Description.
 Description.
 * **kill sessions**  
 Description.
-* **enhanced log viewer**  
+* **enhanced HB log viewer**  
 Description.
 * **remote control via messenger**  
 Description.
