@@ -1,5 +1,5 @@
-**TaskManager.cs:58**  
-* `TaskManager.Pulse` introduces some logic on the order of `IManager`s execution.
+**TaskManager.cs**  
+* @58`TaskManager.Pulse` introduces some logic on the order of `IManager`s execution.
 
 **FiniteStateMachine/*.***  
 * Introduces some kind of `FSM` behavior. BTW `State` does not represent classic machine state. Classic states defined implicitly by `State.NeedToRun` and internal logic of `State.Run` method. `State.Run` called in a loop each time executing different branches as predicates are changing. Each `State` descendant looks like a whole `FSM`, `Engine` like a collection of `FSM`s.  
