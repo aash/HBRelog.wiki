@@ -1,10 +1,14 @@
-* HB key pool  
-
-* proceed to the next task if HB profile finished  
-
-* keyboard short-cuts  
-
-* ability to reuse existing wow32 process
-* kill sessions
-* enhanced log viewer
-* remote control via messenger
+* **HB key pool**  
+Now HB keys is hard linked to HBR(elog) profiles, so you should assign keys by hand. Suppose you have two HBR profiles (X and Y) which bound to the same HB key (Z); and also you have a bunch of free HB keys. You can not run them without assigning free HB key by hand to either X or Y. So lets introduce new global option to specify all HB key you have. And it will be HBRelog's job to assign free keys.
+* **proceed to the next task if HB profile finished**  
+Description.
+* **keyboard short-cuts**  
+Description.
+* **ability to reuse existing wow32 process**  
+Description.
+* **kill sessions**  
+Description.
+* **enhanced log viewer**  
+Description.
+* **remote control via messenger**  
+Description.
