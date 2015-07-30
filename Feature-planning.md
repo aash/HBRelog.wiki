@@ -7,7 +7,7 @@ Description.
 * **keyboard short-cuts**  
 Description.
 * **ability to reuse existing wow32 process**  
-Description.
+This feature is handy when you debug/optimize/change your profiles frequently. It saves some time so the process is less painful.
 * **kill sessions**  
 Description.
 * **enhanced HB log viewer**  
