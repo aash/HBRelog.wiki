@@ -1,3 +1,4 @@
+# features
 * **per profile HBR log viewer**  
 It is difficult to filter out profile specific messages, so per profile log viewer would be handy.
 * **[done] ~~HB key pool~~**  
@@ -14,3 +15,8 @@ Description.
 Description.
 * **remote control via messenger**  
 Description.
+* **mark character profiles belonging to same account**
+* **various utility commands**  
+ * foreground all windows
+ * start/stop/pause bot
+ * 
