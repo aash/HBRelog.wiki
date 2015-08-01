@@ -1,4 +1,5 @@
 # features
+* **ability to control remote instances of HB/WoW**  
 * **per profile HBR log viewer**  
 It is difficult to filter out profile specific messages, so per profile log viewer would be handy.
 * **[done] ~~HB key pool~~**  
