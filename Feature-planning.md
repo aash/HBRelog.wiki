@@ -1,14 +1,14 @@
 * **per profile HBR log viewer**  
 It is difficult to filter out profile specific messages, so per profile log viewer would be handy.
-* **HB key pool**  
+* **[done] ~~HB key pool~~**  
 Now HB keys is hard linked to HBR(elog) profiles, so you should assign keys by hand. Suppose you have two HBR profiles (X and Y) which bound to the same HB key (Z); and also you have a bunch of free HB keys. You can not run them without assigning free HB key by hand to either X or Y. So lets introduce new global option to specify all HB key you have. And it will be HBRelog's job to assign free keys.
-* **proceed to the next task if HB profile finished**  
+* **[done] ~~proceed to the next task if HB profile finished~~**  
 Description.
 * **keyboard short-cuts**  
 Description.
-* **ability to reuse existing wow32 process**  
+* **[done] ~~ability to reuse existing wow32 process~~**  
 This feature is handy when you debug/optimize/change your profiles frequently. It saves some time so the process is less painful.
-* **kill sessions**  
+* **[done] ~~kill sessions~~**  
 Description.
 * **enhanced HB log viewer**  
 Description.
