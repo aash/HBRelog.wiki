@@ -23,4 +23,5 @@ Description.
 * **various utility commands**  
  * foreground all windows
  * start/stop/pause bot
- * 
+* **support fast character switch**  
+Description.
