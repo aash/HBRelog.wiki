@@ -9,6 +9,7 @@ IMO `Engine`/`State` should be reimplemented with coroutines because it will:
 
 **WoW/WowLockToken.cs**  
 * Looks like the only application of `WowLockToken.LockObject` is to ensure exclusive access to `config.wtf`, other uses looks confusing/haze.
+* Using `Launcher.exe` is the odd way to make `async` wow process start.
 
 **HBRelogManager.cs, HBRelogHelper.cs, Remoting/**  
 * In order to add control over HB client directly from HBRelog, I need to change remoting protocol from simplex to duplex.
