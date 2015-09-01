@@ -17,8 +17,6 @@ This feature is handy when you debug/optimize/change your profiles frequently. I
 Description.
 * **enhanced HB log viewer**  
 Description.
-* **remote control via messenger**  
-Description.
 * **mark character profiles belonging to same account**
 * **various utility commands**  
  * foreground all windows
