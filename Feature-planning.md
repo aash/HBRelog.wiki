@@ -1,14 +1,12 @@
 # features
-* **source automatic update**  
+* **automatic update/rebuild**  
 so user no longer need to download and unzip the sources by hand, all is done by the build script
 * **implement remote control over HBRelog via gtalk/web-interface**  
 it could be handy for people who have many PC with bots at their hand, so having single app to control them is the must
 * **per profile HBR log viewer**  
 It is difficult to filter out profile specific messages, so per profile log viewer would be handy.
 * **keyboard short-cuts**  
-Description.
 * **enhanced HB log viewer**  
-Description.
 * **mark character profiles belonging to same account**
 * **various utility commands**  
  * foreground all windows
