@@ -22,5 +22,5 @@ Description.
  * foreground all windows
  * start/stop/pause bot
 * **support fast character switch**  
-* **support hb_key capability list**  
+* **hb_key capability list**  
 Each key in the pool can be bound to different accounts which have different set of purchases. So there should be a way to select proper key.
